@@ -1,4 +1,5 @@
 #Learning outcomes in this Project:
+
 Inheritance & Generics
 Exception Handling
 Luhn Algorithm
@@ -6,7 +7,8 @@ Reading Files
 (SQL) Connecting to a Database with JDBC
 Gradle, Design patterns & DAO (Bonus - Final Step)
 
-#Simple Banking System
+#Simple Banking System:
+
 We live busy lives these days. Between work, chores, and other things in our to-do lists, it can be tough to catch your breath and stay calm. Credit cards are one of the things that save us time, energy, and nerves. From not having to carry a wallet full of cash to consumer protection, cards make our lives easier in many ways. In this project, we will develop a simple banking system with a database.
 
 Credit card numbers ensure easy payments, and they also help prevent payment errors and fraud. Card numbers are evolving, and they might look different in the near future.
